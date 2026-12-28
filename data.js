@@ -417,16 +417,16 @@ window.WK_DATA = {
     "opponent": "FORTY PLUS",
     "score": "56-52",
     "quarters": [
-      17,
-      13,
-      13,
-      13,
-      56,
       11,
       11,
       13,
       17,
-      52
+      52,
+      17,
+      13,
+      13,
+      13,
+      56
     ],
     "summary": "Οι Wonder Kids κράτησαν το προβάδισμα στο μεγαλύτερο μέρος του αγώνα και πήραν την πρώτη τους νίκη στο Summer League.",
     "mvp": "Ισάακ Αγιούμπ",
@@ -499,16 +499,16 @@ window.WK_DATA = {
     "opponent": "MPEI SIRIOUS",
     "score": "85-46",
     "quarters": [
-      21,
-      25,
-      23,
-      16,
-      85,
       12,
       6,
       11,
       17,
-      46
+      46,
+      21,
+      25,
+      23,
+      16,
+      85
     ],
     "summary": "Επιβλητική εμφάνιση στην πρεμιέρα του Summer League. Ο Χατζηαντωνιάδης κυριάρχησε με double-double.",
     "mvp": "Χατζηαντωνιάδης",
@@ -567,16 +567,16 @@ window.WK_DATA = {
     "opponent": "THE BEEFS",
     "score": "66-54",
     "quarters": [
-      19,
-      19,
-      6,
-      22,
-      66,
       13,
       11,
       18,
       12,
-      54
+      54,
+      19,
+      19,
+      6,
+      22,
+      66
     ],
     "summary": "Δεύτερη νίκη επί των Beefs και πρόκριση στους 16 της Division 2. Η ταχύτητα και η πίεση έκαναν τη διαφορά.",
     "url": "https://atlasbasket.gr/posts/division2_top32_g2_wonderkids_thebeefs"
@@ -587,16 +587,16 @@ window.WK_DATA = {
     "opponent": "AEGINA SHAKERS",
     "score": "57-55",
     "quarters": [
-      17,
-      19,
-      16,
-      5,
-      57,
       9,
       27,
       5,
       14,
-      55
+      55,
+      17,
+      19,
+      16,
+      5,
+      57
     ],
     "summary": "Ντέρμπι με εναλλαγές στο σκορ, που κρίθηκε υπέρ των Wonder Kids στο φινάλε.",
     "url": "https://atlasbasket.gr/posts/division1_r1_wonderkidsvsshakers"
@@ -607,16 +607,16 @@ window.WK_DATA = {
     "opponent": "ΕΛΛΑΝΙΟΙ",
     "score": "46-53",
     "quarters": [
-      9,
-      11,
-      22,
-      4,
-      46,
       7,
       16,
       20,
       10,
-      53
+      53,
+      9,
+      11,
+      22,
+      4,
+      46
     ],
     "summary": "Οι Ελλάνιοι πήραν την πρώτη τους νίκη στη σεζόν με δυνατή άμυνα και μεγαλύτερο βάθος. Για τους Wonder Kids ξεχώρισε ο Φεργαδιώτης.",
     "mvp": "Άκης Βερεντζιώτης (αντίπαλος)",
@@ -703,16 +703,16 @@ window.WK_DATA = {
     "opponent": "ABALEIROS",
     "score": "91-56",
     "quarters": [
-      19,
-      24,
-      13,
-      35,
-      91,
       12,
       25,
       10,
       9,
-      56
+      56,
+      19,
+      24,
+      13,
+      35,
+      91
     ],
     "summary": "Δυναμικό ξεκίνημα στη South Division 1. Οι Wonder Kids ξέφυγαν στο τελευταίο δεκάλεπτο.",
     "url": "https://atlasbasket.gr/posts/south_d1_r1_wonderkidsvsabaleiros"
@@ -743,16 +743,16 @@ window.WK_DATA = {
     "opponent": "BEASLEYS",
     "score": "64-56",
     "quarters": [
-      23,
-      12,
-      5,
-      24,
-      64,
       9,
       20,
       19,
       8,
-      56
+      56,
+      23,
+      12,
+      5,
+      24,
+      64
     ],
     "summary": "Οι Wonder Kids προκρίθηκαν στον τρίτο γύρο του Atlas Cup με ταχύτητα και αποτελεσματικότητα από την περιφέρεια.",
     "url": "https://atlasbasket.gr/posts/atlascup_r2_wonderkidsvsbeasleys"
@@ -807,16 +807,16 @@ window.WK_DATA = {
     "opponent": "MAD BULLS",
     "score": "60-63",
     "quarters": [
-      11,
-      22,
-      10,
-      17,
-      60,
       7,
       17,
       18,
       21,
-      63
+      63,
+      11,
+      22,
+      10,
+      17,
+      60
     ],
     "summary": "Οι Wonder Kids είχαν το προβάδισμα για μεγάλο διάστημα, αλλά οι Mad Bulls έκαναν ανατροπή στο τέλος.",
     "url": "https://atlasbasket.gr/posts/division1_south_r11_wonderkidsvsmadbulls"
@@ -827,16 +827,16 @@ window.WK_DATA = {
     "opponent": "ROUKOU BC",
     "score": "64-45",
     "quarters": [
-      8,
-      17,
-      26,
-      13,
-      64,
       14,
       8,
       6,
       17,
-      45
+      45,
+      8,
+      17,
+      26,
+      13,
+      64
     ],
     "summary": "Η είσοδος του Συμπάρδη άλλαξε την εικόνα. Οι Wonder Kids ανέβασαν την αμυντική ένταση και έτρεξαν στο ανοιχτό γήπεδο.",
     "mvp": "Τάσος Συμπάρδης",
@@ -875,16 +875,16 @@ window.WK_DATA = {
     "opponent": "ΜΠΥΡΑΚΛΗΣ BC",
     "score": "67-54",
     "quarters": [
-      14,
-      18,
-      21,
-      14,
-      67,
       16,
       13,
       14,
       11,
-      54
+      54,
+      14,
+      18,
+      21,
+      14,
+      67
     ],
     "summary": "Μετά από αμφίρροπο πρώτο μισό, οι Wonder Kids ανέβασαν ρυθμό και πήραν προβάδισμα 13 πόντων στο Game 1 των προημιτελικών.",
     "url": "https://atlasbasket.gr/posts/playoffs_div2_top8_g1_wonderkidsvsmpyraklis"
@@ -895,16 +895,16 @@ window.WK_DATA = {
     "opponent": "THE BRICKS",
     "score": "56-84",
     "quarters": [
-      17,
-      15,
-      10,
-      14,
-      56,
       23,
       18,
       30,
       13,
-      84
+      84,
+      17,
+      15,
+      10,
+      14,
+      56
     ],
     "summary": "Οι Bricks κυριάρχησαν στο δεύτερο ημίχρονο και πήραν την πρόκριση στο Final Four.",
     "url": "https://atlasbasket.gr/posts/summerleague_d3_top8_wonderkidsvsthebricks"
