@@ -85,6 +85,7 @@ def extract_table(page_html, page_url):
             if team_index is None:
                 continue
             team = re.sub(r"\s+", " ", texts[team_index]).strip()
+            team = re.sub(r"^\d+\s*", "", team).strip()
             if not team or any(x in norm(team) for x in ("ομάδα", "team")):
                 continue
             # Locate the eight table statistics from the end of the row, ignoring logo and rank cells.
