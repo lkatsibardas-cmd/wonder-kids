@@ -502,3 +502,7 @@ body{background:#080808;color:#f5f4ef}
   .matches-page .division-games .game-row .game-link{white-space:nowrap!important}
   .matches-page .division-games .game-table-head{grid-template-columns:minmax(0,1fr) minmax(0,1.65fr) minmax(92px,1.05fr)!important}
 }
+
+/* Roster pawn: preserve desktop icon and force white on phones only. */
+.site-header .nav a .roster-pawn{font:inherit;letter-spacing:inherit;text-transform:none;line-height:1.15}
+@media(max-width:560px){.site-header .nav a .roster-pawn{color:#fff!important;filter:brightness(0) invert(1);font-size:17px!important}}
