@@ -3,7 +3,7 @@ window.WK_DATA = {
   lastUpdated: "2026-12-28",
   players: [
   {
-    "number": null,
+    "number": "7",
     "name": "ΓΑΡΔΕΡΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
     "hasStats": true,
     "gp": 10,
@@ -23,7 +23,7 @@ window.WK_DATA = {
     "eff": 186
   },
   {
-    "number": null,
+    "number": "3",
     "name": "ΤΣΕΛΙΟΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
     "hasStats": true,
     "gp": 9,
@@ -43,7 +43,7 @@ window.WK_DATA = {
     "eff": 139
   },
   {
-    "number": null,
+    "number": "9",
     "name": "ΚΑΤΣΙΒΑΡΔΑΣ ΛΑΜΠΡΟΣ",
     "hasStats": true,
     "gp": 2,
@@ -63,7 +63,7 @@ window.WK_DATA = {
     "eff": 13
   },
   {
-    "number": null,
+    "number": "8",
     "name": "ΑΓΙΟΥΜΠ ΙΣΑΑΚ",
     "hasStats": true,
     "gp": 8,
@@ -83,7 +83,7 @@ window.WK_DATA = {
     "eff": 55
   },
   {
-    "number": null,
+    "number": "26",
     "name": "ΧΑΤΖΗΑΝΤΩΝΙΑΔΗΣ ΔΗΜΗΤΡΗΣ",
     "hasStats": true,
     "gp": 9,
@@ -103,7 +103,7 @@ window.WK_DATA = {
     "eff": 149
   },
   {
-    "number": null,
+    "number": "77",
     "name": "ΦΕΡΓΑΔΙΩΤΗΣ ΘΑΝΑΣΗΣ",
     "hasStats": true,
     "gp": 11,
@@ -123,7 +123,7 @@ window.WK_DATA = {
     "eff": 59
   },
   {
-    "number": null,
+    "number": "01",
     "name": "ΒΑΣΣΗΣ ΜΙΧΑΗΛ",
     "hasStats": true,
     "gp": 3,
@@ -143,7 +143,7 @@ window.WK_DATA = {
     "eff": 45
   },
   {
-    "number": null,
+    "number": "4",
     "name": "ΣΥΜΠΑΡΔΗΣ ΤΑΣΟΣ",
     "hasStats": true,
     "gp": 8,
@@ -163,7 +163,7 @@ window.WK_DATA = {
     "eff": 112
   },
   {
-    "number": null,
+    "number": "22",
     "name": "ΦΟΥΝΤΟΠΟΥΛΟΣ ΝΙΚΟΣ",
     "hasStats": true,
     "gp": 5,
@@ -183,7 +183,7 @@ window.WK_DATA = {
     "eff": 42
   },
   {
-    "number": null,
+    "number": "23",
     "name": "ΚΟΡΙΛΗΣ ΜΑΝΟΣ",
     "hasStats": true,
     "gp": 3,
@@ -203,7 +203,7 @@ window.WK_DATA = {
     "eff": 11
   },
   {
-    "number": null,
+    "number": "30",
     "name": "ΠΑΤΑΚΑΣ ΝΙΚΟΣ",
     "hasStats": true,
     "gp": 6,
@@ -223,7 +223,7 @@ window.WK_DATA = {
     "eff": 35
   },
   {
-    "number": null,
+    "number": "02",
     "name": "ΜΠΟΥΚΟΥΡΑΣ ΧΡΗΣΤΟΣ",
     "hasStats": true,
     "gp": 3,
@@ -243,7 +243,7 @@ window.WK_DATA = {
     "eff": 16
   },
   {
-    "number": null,
+    "number": "03",
     "name": "ΜΑΝΩΛΗΚΑΣ ΓΕΩΡΓΙΟΣ",
     "hasStats": true,
     "gp": 1,
@@ -263,7 +263,7 @@ window.WK_DATA = {
     "eff": -1
   },
   {
-    "number": null,
+    "number": "66",
     "name": "ΜΗΤΣΑΣ ΑΘΑΝΑΣΙΟΣ",
     "hasStats": true,
     "gp": 1,
@@ -283,7 +283,7 @@ window.WK_DATA = {
     "eff": -4
   },
   {
-    "number": null,
+    "number": "99",
     "name": "ΛΙΑΠΗΣ ΙΑΚΩΒΟΣ",
     "hasStats": true,
     "gp": 1,
@@ -303,7 +303,7 @@ window.WK_DATA = {
     "eff": 5
   },
   {
-    "number": null,
+    "number": "10",
     "name": "ΚΟΥΛΙΟΥΦΑΣ ΧΡΗΣΤΟΣ",
     "hasStats": true,
     "gp": 3,
@@ -323,7 +323,7 @@ window.WK_DATA = {
     "eff": 32
   },
   {
-    "number": null,
+    "number": "12",
     "name": "ΜΠΟΥΡΛΑΚΗΣ ΔΗΜΗΤΡΗΣ",
     "hasStats": true,
     "gp": 3,
@@ -343,7 +343,7 @@ window.WK_DATA = {
     "eff": 17
   },
   {
-    "number": null,
+    "number": "44",
     "name": "ΣΤΡΑΤΑΡΙΔΑΚΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
     "hasStats": true,
     "gp": 4,
@@ -363,27 +363,27 @@ window.WK_DATA = {
     "eff": 8
   },
   {
-    "number": null,
+    "number": "94",
     "name": "ΜΠΑΛΙΟΣ ΑΓΓΕΛΟΣ",
     "hasStats": false
   },
   {
-    "number": null,
+    "number": "55",
     "name": "ΚΕΧΑΓΙΑΣ ΙΩΑΝΝΗΣ",
     "hasStats": false
   },
   {
-    "number": null,
+    "number": "19",
     "name": "ΣΑΜΠΑΝΑΙ ΔΗΜΗΤΡΗΣ",
     "hasStats": false
   },
   {
-    "number": null,
+    "number": "21",
     "name": "ΣΤΑΥΡΑΚΑΚΗΣ ΓΙΩΡΓΟΣ",
     "hasStats": false
   },
   {
-    "number": null,
+    "number": "16",
     "name": "ΜΗΤΣΙΟΣ ΑΛΕΞΑΝΔΡΟΣ",
     "hasStats": false
   }
