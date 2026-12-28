@@ -421,3 +421,20 @@ body{background:#080808;color:#f5f4ef}
 @media(min-width:561px){
   .dashboard-shortcuts{display:none!important}
 }
+
+
+/* Final mobile layout: navigation always expanded; shortcuts between logo and leaders. */
+.dashboard-shortcuts{display:none}
+@media(max-width:560px){
+  .site-header{height:auto!important;min-height:0!important;display:flex!important;flex-wrap:wrap!important}
+  .site-header .menu-toggle{display:none!important}
+  .site-header .nav{display:grid!important;position:static!important;width:100%!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:7px!important}
+  .dashboard-home{display:block!important}
+  .dashboard-hero{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:14px!important}
+  .dashboard-hero-logo{order:0!important;align-self:center!important}
+  .dashboard-shortcuts{order:1!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;width:100%!important;margin:0!important;padding:0!important;gap:8px!important}
+  .home-leaders-panel{order:2!important;width:100%!important}
+  .home-match-dashboard{order:3!important}
+  .home-instagram-section{order:4!important}
+}
+@media(min-width:561px){.dashboard-shortcuts{display:none!important}}
