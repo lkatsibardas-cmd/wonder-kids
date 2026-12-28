@@ -212,3 +212,35 @@ body{background:#080808;color:#f5f4ef}
 .home-stats-motto em{color:#fff;font-style:normal}
 @media(max-width:900px){.dashboard-hero{height:275px}.dashboard-hero-logo{width:min(60vw,390px);height:230px}.home-match-dashboard{grid-template-columns:1fr}.home-stats-strip{grid-template-columns:repeat(3,1fr)}.home-stats-motto{grid-column:1/-1;border-top:1px solid #80642b;min-height:54px}}
 @media(max-width:560px){.dashboard-hero{height:235px}.dashboard-hero-logo{width:82vw;height:205px}.dashboard-shortcuts{padding:0 12px}.home-match-dashboard{padding:14px 12px 20px;gap:14px}.home-division-heading{padding:12px}.home-division-heading h2{font-size:27px}.home-division-heading>a{font-size:8px}.home-match-head,.home-match-row{grid-template-columns:minmax(0,1.5fr) minmax(52px,.6fr) 68px;gap:5px;padding-left:9px;padding-right:9px}.home-match-head span:nth-child(3),.home-match-row small{display:none}.home-match-row strong{font-size:10px}.home-match-row b{font-size:19px}.home-match-row a{font-size:8px;padding:7px 8px}.home-stats-strip{margin-left:12px;margin-right:12px}.home-stats-strip>div{min-height:70px}.home-stats-strip b{font-size:29px}}
+
+/* Player profile cards */
+.player-card-button{width:100%;text-align:left;color:inherit;font:inherit;cursor:pointer;position:relative;display:flex;align-items:center;gap:16px;background:linear-gradient(135deg,#171717,#080808);border:1px solid #55431e;border-radius:12px;padding:18px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.player-card-button:hover,.player-card-button:focus-visible{transform:translateY(-3px);border-color:#e8b52f;box-shadow:0 10px 28px #d4a52b22;outline:none}
+.player-card-button .player-info{flex:1;min-width:0}
+.player-card-button .player-info h3{margin:0 0 5px}
+.player-card-open{font-size:9px;letter-spacing:1px;color:#e8b52f;font-weight:900;white-space:nowrap}
+.player-profile-overlay{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.84);backdrop-filter:blur(8px);display:grid;place-items:center;padding:20px;overflow:auto}
+.player-profile-card{position:relative;width:min(760px,100%);max-height:min(90vh,900px);overflow:auto;background:linear-gradient(145deg,#191919,#080808 70%);border:1px solid #a77c28;border-radius:18px;box-shadow:0 24px 90px #000; color:#f7f4ed;padding:26px}
+.profile-close{position:absolute;right:15px;top:12px;z-index:2;width:38px;height:38px;border:1px solid #80632a;border-radius:50%;background:#090909;color:#f1c34f;font-size:27px;line-height:1;cursor:pointer}
+.profile-hero{display:flex;align-items:center;gap:22px;padding:12px 45px 24px 0;border-bottom:1px solid #5b4722}
+.profile-jersey{width:112px;height:112px;flex:none;display:grid;place-items:center;border:2px solid #e8b52f;border-radius:16px;background:linear-gradient(145deg,#282115,#070707);font:900 58px 'Barlow Condensed';color:#f3c24c;text-shadow:0 3px 14px #d69e2a55}
+.profile-identity span{font-size:9px;letter-spacing:2px;color:#d7ad4a;font-weight:900}
+.profile-identity h2{font:900 clamp(22px,4vw,36px)/1.08 'Barlow Condensed',sans-serif;margin:9px 0;color:#fff}
+.profile-identity small{font-size:10px;letter-spacing:1.5px;color:#aaa}
+.profile-summary-grid,.profile-stats-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.profile-stat{min-width:0;padding:13px 10px;border:1px solid #3b3324;border-radius:9px;background:linear-gradient(135deg,#171510,#0c0c0c);display:flex;flex-direction:column;gap:7px}
+.profile-stat span{font-size:9px;letter-spacing:.8px;color:#aaa;font-weight:800}
+.profile-stat b{font:900 25px 'Barlow Condensed';color:#efc24e}
+.profile-section-title{margin:24px 0 0;padding-bottom:9px;border-bottom:1px solid #60491e;color:#e6b944;font-size:10px;letter-spacing:1.8px;font-weight:900}
+.profile-shooting{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.profile-shooting-row{display:flex;flex-direction:column;gap:7px;padding:13px 10px;background:#111;border:1px solid #34302a;border-radius:8px}
+.profile-shooting-row span{font-size:9px;color:#aaa}
+.profile-shooting-row b{font-size:13px;color:#fff}
+.profile-note{margin:18px 0 0;color:#888;font-size:10px;line-height:1.5}
+@media(max-width:560px){.player-profile-overlay{padding:10px;align-items:start}.player-profile-card{padding:18px 14px;border-radius:14px;max-height:94vh}.profile-hero{gap:13px}.profile-jersey{width:76px;height:82px;font-size:42px}.profile-summary-grid,.profile-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.profile-shooting{grid-template-columns:1fr}.profile-stat{padding:10px}.profile-stat b{font-size:22px}}
+/* Keep the central crest fully visible at every viewport size */
+.dashboard-hero{height:285px}
+.dashboard-hero-logo{width:min(36vw,350px);height:205px;max-width:calc(100% - 32px);overflow:visible}
+.dashboard-hero-logo img{width:100%;height:100%;object-fit:contain;object-position:center}
+@media(max-width:900px){.dashboard-hero{height:245px}.dashboard-hero-logo{width:min(48vw,300px);height:185px}}
+@media(max-width:560px){.dashboard-hero{height:205px}.dashboard-hero-logo{width:min(66vw,245px);height:160px}}
