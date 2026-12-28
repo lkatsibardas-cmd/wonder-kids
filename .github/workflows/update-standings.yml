@@ -4,7 +4,6 @@ on:
     branches: [main]
     paths:
       - "scripts/update_standings.py"
-      - "scripts/inspect_atlas_team.py"
       - ".github/workflows/update-standings.yml"
   workflow_dispatch:
   schedule:
@@ -23,8 +22,6 @@ jobs:
         run: |
           pip install beautifulsoup4 playwright
           playwright install chromium --with-deps
-      - name: Inspect AtlasBasket Wonder Kids team page
-        run: python scripts/inspect_atlas_team.py
       - name: Fetch current Division 1 South standings
         run: python scripts/update_standings.py
       - name: Commit refreshed table
