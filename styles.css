@@ -247,3 +247,40 @@ body{background:#080808;color:#f5f4ef}
 
 .stats-player-open{border:0;background:transparent;color:#f1c34f;font:inherit;font-weight:800;text-align:left;cursor:pointer;padding:3px 0}
 .stats-player-open:hover,.stats-player-open:focus-visible{color:#fff;text-decoration:underline;outline:none}
+
+/* AtlasBasket standings page */
+.standings-page{max-width:1700px;margin:0 auto;padding:58px clamp(16px,3vw,48px) 72px}
+.standings-intro{margin-bottom:26px}
+.standings-intro h1{font:900 clamp(42px,6vw,76px)/.95 'Barlow Condensed',sans-serif;letter-spacing:-1px;margin:12px 0;color:#f6f3eb}
+.standings-intro h1 em{font-style:normal;color:var(--gold,#e5b944)}
+.standings-intro>p:last-of-type{font-size:13px;color:#aaa}
+.standings-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px;padding:12px 15px;border:1px solid #3c3321;border-radius:8px;background:#111;font-size:10px;color:#aaa}
+.standings-meta a{color:#eac052;font-weight:900;letter-spacing:.8px}
+.standings-panel{border:1px solid #695020;border-top:5px solid #e8b52f;border-radius:14px;overflow:hidden;background:linear-gradient(145deg,#141414,#080808);box-shadow:0 18px 50px #0008}
+.standings-panel-head{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;background:linear-gradient(100deg,#211a0d,#090909);border-bottom:1px solid #5b4722}
+.standings-panel-head>div{display:flex;align-items:center;gap:13px}
+.standings-panel-head h2{margin:0;font:900 25px 'Barlow Condensed';letter-spacing:1px}
+.standings-panel-head small{display:block;color:#c5a85c;font-size:9px;letter-spacing:2px;margin-top:4px}
+.standings-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#e8b52f;color:#15110a;font-size:22px}
+.standings-panel-head>span:last-child{font-size:10px;color:#d9bd73;font-weight:900;letter-spacing:1px}
+.standings-table-wrap{width:100%;overflow-x:auto}
+.standings-table{width:100%;border-collapse:collapse;min-width:920px;font-size:12px}
+.standings-table th{padding:15px 11px;text-align:center;background:#0d0d0d;color:#d9bd73;font-size:9px;letter-spacing:.7px;font-weight:900;white-space:nowrap;border-bottom:1px solid #554321}
+.standings-table th:nth-child(2){text-align:left;min-width:205px}
+.standings-table td{padding:12px 11px;text-align:center;border-bottom:1px solid #292929;color:#ddd;white-space:nowrap}
+.standings-table tbody tr:last-child td{border-bottom:0}
+.standings-table tbody tr:hover{background:#ffffff08}
+.standings-table .standing-position{width:42px;color:#aaa;font-weight:900}
+.standing-team{display:flex;align-items:center;gap:10px;text-align:left;min-width:0}
+.standing-team strong{font-size:12px;color:#f2f0e9}
+.standing-team-logo,.standing-team-monogram{width:28px;height:28px;flex:none;object-fit:contain;border-radius:50%;background:#222;border:1px solid #555}
+.standing-team-monogram{display:grid;place-items:center;color:#e7c052;font-size:12px;font-weight:900}
+.standing-points{font-weight:900;color:#f1c34f!important;font-size:14px}
+.positive-diff{color:#9ed39d!important;font-weight:800}
+.negative-diff{color:#e19b91!important}
+.wonder-kids-row{background:linear-gradient(90deg,#4a361333,#1c160b99);box-shadow:inset 4px 0 #e8b52f}
+.wonder-kids-row .standing-team strong{color:#ffd76b}
+.standing-you{margin-left:4px;padding:4px 6px;border-radius:4px;background:#d6a52d;color:#111;font-size:7px;font-weight:1000;letter-spacing:.5px}
+.standings-footnote{margin:0;padding:14px 18px;border-top:1px solid #383027;color:#888;font-size:10px;line-height:1.6}
+.standings-loading{padding:28px!important;text-align:center!important;color:#aaa!important}
+@media(max-width:600px){.standings-page{padding:40px 12px}.standings-meta{align-items:flex-start;flex-direction:column}.standings-panel-head{padding:14px}.standings-panel-head h2{font-size:21px}}
