@@ -7,8 +7,6 @@ from bs4 import BeautifulSoup
 from playwright.async_api import async_playwright
 
 EVENTS_URL = "https://atlasbasket.gr/events"
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; WonderKidsStandingsBot/1.0)"}
-
 def norm(value):
     return re.sub(r"\s+", " ", value or "").strip().casefold()
 
