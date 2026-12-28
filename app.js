@@ -21,3 +21,20 @@ function matchOpponent(m){if(m.opponent&&String(m.opponent).trim())return String
 function matchCard(m){const opponent=matchOpponent(m);const q=Array.isArray(m.quarters)?m.quarters:[];const date=m.date||m.matchDate||m.playedAt||"—";const details=q.length>=10?`<details class="game-details"><summary>Αναλυτικά σκορ ανά περίοδο</summary><div class="quarter-results"><strong>${esc(opponent)}</strong><b>Π1</b><b>Π2</b><b>Π3</b><b>Π4</b><b>Σύνολο</b><strong>${esc(opponent)}</strong>${q.slice(0,5).map(v=>`<span>${esc(v)}</span>`).join("")}<strong>WONDER KIDS</strong>${q.slice(5,10).map(v=>`<span>${esc(v)}</span>`).join("")}</div>${m.mvp?`<p><b>MVP:</b> ${esc(m.mvp)} · ${esc(m.mvpStats||"")}</p>`:""}${m.keyPlayer?`<p><b>KEY PLAYER:</b> ${esc(m.keyPlayer)} · ${esc(m.keyStats||"")}</p>`:""}${m.wonderPlayer?`<p><b>WONDER KIDS:</b> ${esc(m.wonderPlayer)} · ${esc(m.wonderStats||"")}</p>`:""}</details>`:"";return `<article class="game-row"><span class="game-date">${esc(date)}</span><strong class="game-opponent">${esc(opponent)}</strong><strong class="game-score">${esc(m.score||"—")}</strong><span class="game-category">${esc(m.competition||"")}</span><a class="game-link" href="${esc(m.url||"#")}" target="_blank" rel="noopener">ΣΤΑΤΙΣΤΙΚΑ ↗</a>${details}</article>`;}
 function renderDivision(id,number){const target=document.getElementById(id);if(!target)return;const list=matches.filter(m=>String(m.competition||"").toLowerCase().includes("division "+number));const count=document.getElementById(id.replace("-matches","-count"));if(count)count.textContent=list.length+" ΑΓΩΝΕΣ";target.innerHTML=list.length?`<div class="game-table-head"><span>ΗΜΕΡΟΜΗΝΙΑ</span><span>ΑΝΑΜΕΤΡΗΣΗ</span><span>ΣΚΟΡ</span><span>ΚΑΤΗΓΟΡΙΑ</span><span></span></div>`+list.map(matchCard).join(""):`<div class="empty-state">Δεν υπάρχουν ακόμη καταχωρημένοι αγώνες στη Division ${number}.</div>`;}
 renderDivision("division1-matches",1);renderDivision("division2-matches",2);
+
+/* Homepage: live Division 1 / Division 2 preview from the same match data */
+const homeD1=document.getElementById("home-d1-matches");
+const homeD2=document.getElementById("home-d2-matches");
+function renderHomeDivision(target,number){
+ if(!target)return;
+ const list=matches.filter(m=>String(m.competition||"").toLowerCase().includes("division "+number)).slice(0,3);
+ target.innerHTML=list.length?list.map(m=>`<div class="home-match-row"><strong>${esc(matchOpponent(m))}</strong><b>${esc(m.score||"—")}</b><small>${esc(m.competition||"")}</small><a href="${esc(m.url||"matches.html")}" target="_blank" rel="noopener">ΣΤΑΤΙΣΤΙΚΑ</a></div>`).join(""):`<div class="home-match-empty">Δεν υπάρχουν ακόμη καταχωρημένοι αγώνες.</div>`;
+}
+renderHomeDivision(homeD1,1);
+renderHomeDivision(homeD2,2);
+const homePlayerCount=document.getElementById("home-player-count");
+const homeStatPlayers=document.getElementById("home-stat-players");
+const homeStatGames=document.getElementById("home-stat-games");
+if(homePlayerCount)homePlayerCount.textContent=data.players.length;
+if(homeStatPlayers)homeStatPlayers.textContent=data.players.length;
+if(homeStatGames)homeStatGames.textContent=matches.length;
