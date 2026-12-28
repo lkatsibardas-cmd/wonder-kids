@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "scripts/update_standings.py"
+      - "scripts/update_standings.py"\n      - "scripts/inspect_atlas_team.py"
       - ".github/workflows/update-standings.yml"
   workflow_dispatch:
   schedule:
