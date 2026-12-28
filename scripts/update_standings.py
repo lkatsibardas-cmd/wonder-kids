@@ -37,6 +37,9 @@ def find_standings_url(soup):
             if ("division" in href and "1" in href and "south" in href) or ("division 1" in label and "south" in label):
                 candidates.append((8, urljoin(EVENTS_URL, a["href"])))
     if not candidates:
+        print("ATLAS EVENTS TITLE:", soup.title.get_text(" ", strip=True) if soup.title else "no title")
+        print("ATLAS EVENTS TEXT:", soup.get_text(" ", strip=True)[:5000])
+        print("ATLAS EVENTS LINKS:", [(a.get_text(" ", strip=True), a.get("href")) for a in soup.find_all("a", href=True)][:100])
         raise RuntimeError("Could not locate the Division 1 standings link on AtlasBasket events page.")
     candidates.sort(reverse=True)
     return candidates[0][1]
