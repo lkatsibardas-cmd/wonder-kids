@@ -406,7 +406,6 @@ window.WK_DATA = {
       22,
       66
     ],
-    "summary": "Οι Wonder Kids πήραν σημαντική διαφορά με όπλο την ταχύτητα και το transition, ενώ τα τρίποντα έδωσαν την τελική ώθηση.",
     "mvp": "Χατζηαντωνιάδης",
     "mvpStats": "26 πόντοι, 9 ριμπάουντ",
     "url": "https://atlasbasket.gr/posts/division2_top32_game1_thebeefsvswonderkids"
@@ -428,7 +427,6 @@ window.WK_DATA = {
       13,
       56
     ],
-    "summary": "Οι Wonder Kids κράτησαν το προβάδισμα στο μεγαλύτερο μέρος του αγώνα και πήραν την πρώτη τους νίκη στο Summer League.",
     "mvp": "Ισάακ Αγιούμπ",
     "mvpStats": "6 πόντοι, 9 ριμπάουντ, 1 ασίστ",
     "url": "https://atlasbasket.gr/posts/summerleague_div3_r2_wonderkidsvsfortyplus"
@@ -450,7 +448,6 @@ window.WK_DATA = {
       11,
       69
     ],
-    "summary": "Οι Wonder Kids επέστρεψαν στις νίκες με παραγωγικό πρώτο και τρίτο δεκάλεπτο.",
     "url": "https://atlasbasket.gr/posts/south_d1_r4_sapioivswonderkids"
   },
   {
@@ -470,7 +467,6 @@ window.WK_DATA = {
       13,
       46
     ],
-    "summary": "Οι Wonder Kids ανέβασαν την απόδοσή τους μετά την ανάπαυλα και πήραν τη νίκη, εξασφαλίζοντας θέση στην post season.",
     "url": "https://atlasbasket.gr/posts/south_summer_d3_g7_mpeisiriousvswonderkids"
   },
   {
@@ -490,7 +486,6 @@ window.WK_DATA = {
       20,
       66
     ],
-    "summary": "Οι Wonder Kids γύρισαν το παιχνίδι με πολύ δυνατό δεύτερο ημίχρονο.",
     "url": "https://atlasbasket.gr/posts/summerleague_south_div3_r9_bashockvswonderkids"
   },
   {
@@ -510,7 +505,6 @@ window.WK_DATA = {
       16,
       85
     ],
-    "summary": "Επιβλητική εμφάνιση στην πρεμιέρα του Summer League. Ο Χατζηαντωνιάδης κυριάρχησε με double-double.",
     "mvp": "Χατζηαντωνιάδης",
     "mvpStats": "21 πόντοι, 13 ριμπάουντ",
     "keyPlayer": "Γαρδέρης",
@@ -534,7 +528,6 @@ window.WK_DATA = {
       12,
       63
     ],
-    "summary": "Οι Wonder Kids πάλεψαν και έμειναν κοντά στο σκορ, αλλά οι Pitbulls κράτησαν τη νίκη.",
     "url": "https://atlasbasket.gr/posts/summerleague_div3_r7_pitbullsvswonderkids"
   },
   {
@@ -554,7 +547,6 @@ window.WK_DATA = {
       19,
       62
     ],
-    "summary": "Επιτυχημένη πρεμιέρα στο Atlas Cup και πρόκριση στον δεύτερο γύρο. Η ομάδα διατήρησε το προβάδισμα με βάθος στο ρόστερ.",
     "mvp": "Νίκος Αντωνιάδης",
     "mvpStats": "14 πόντοι, 9 ριμπάουντ, 1 ασίστ, 1 κλέψιμο",
     "keyPlayer": "Παναγιώτης Κάκαρης",
@@ -578,7 +570,6 @@ window.WK_DATA = {
       22,
       66
     ],
-    "summary": "Δεύτερη νίκη επί των Beefs και πρόκριση στους 16 της Division 2. Η ταχύτητα και η πίεση έκαναν τη διαφορά.",
     "url": "https://atlasbasket.gr/posts/division2_top32_g2_wonderkids_thebeefs"
   },
   {
@@ -598,7 +589,6 @@ window.WK_DATA = {
       5,
       57
     ],
-    "summary": "Ντέρμπι με εναλλαγές στο σκορ, που κρίθηκε υπέρ των Wonder Kids στο φινάλε.",
     "url": "https://atlasbasket.gr/posts/division1_r1_wonderkidsvsshakers"
   },
   {
@@ -618,7 +608,6 @@ window.WK_DATA = {
       4,
       46
     ],
-    "summary": "Οι Ελλάνιοι πήραν την πρώτη τους νίκη στη σεζόν με δυνατή άμυνα και μεγαλύτερο βάθος. Για τους Wonder Kids ξεχώρισε ο Φεργαδιώτης.",
     "mvp": "Άκης Βερεντζιώτης (αντίπαλος)",
     "mvpStats": "13 πόντοι, 11 ριμπάουντ, 5 ασίστ, 2 κοψίματα",
     "wonderPlayer": "Θανάσης Φεργαδιώτης",
@@ -642,7 +631,6 @@ window.WK_DATA = {
       16,
       72
     ],
-    "summary": "Εμφατική νίκη και πρόκριση στον επόμενο γύρο. Οι Wonder Kids κυριάρχησαν με ταχύτητα και πολυφωνία.",
     "mvp": "Χατζηαντωνιάδης",
     "mvpStats": "18 πόντοι, 12 ριμπάουντ, 1 ασίστ, 2 κλεψίματα",
     "keyPlayer": "Αγιούμπ",
@@ -666,7 +654,6 @@ window.WK_DATA = {
       20,
       60
     ],
-    "summary": "Οι Wonder Kids ανέτρεψαν την εικόνα στο τελευταίο δεκάλεπτο χάρη στην ενέργεια και το βάθος του πάγκου.",
     "mvp": "Τάσος Συμπάρδης",
     "mvpStats": "24 πόντοι, 7 ριμπάουντ, 1 κλέψιμο",
     "keyPlayer": "Κώστας Γαρδέρης",
@@ -690,7 +677,6 @@ window.WK_DATA = {
       28,
       103
     ],
-    "summary": "Εκρηκτική επιθετική εμφάνιση με 19 εύστοχα τρίποντα και 103 πόντους.",
     "mvp": "Κώστας Γαρδέρης",
     "mvpStats": "22 πόντοι, 5 ριμπάουντ, 7 ασίστ, 9 κλεψίματα",
     "keyPlayer": "Νίκος Φουντόπουλος",
@@ -714,7 +700,6 @@ window.WK_DATA = {
       35,
       91
     ],
-    "summary": "Δυναμικό ξεκίνημα στη South Division 1. Οι Wonder Kids ξέφυγαν στο τελευταίο δεκάλεπτο.",
     "url": "https://atlasbasket.gr/posts/south_d1_r1_wonderkidsvsabaleiros"
   },
   {
@@ -734,7 +719,6 @@ window.WK_DATA = {
       16,
       54
     ],
-    "summary": "Οι Ba.Shock πήραν τη νίκη σε σκληρή αναμέτρηση, παρά το καλό ξεκίνημα των Wonder Kids.",
     "url": "https://atlasbasket.gr/posts/division1_south_r5_bashockvswonderkids"
   },
   {
@@ -754,7 +738,6 @@ window.WK_DATA = {
       24,
       64
     ],
-    "summary": "Οι Wonder Kids προκρίθηκαν στον τρίτο γύρο του Atlas Cup με ταχύτητα και αποτελεσματικότητα από την περιφέρεια.",
     "url": "https://atlasbasket.gr/posts/atlascup_r2_wonderkidsvsbeasleys"
   },
   {
@@ -774,7 +757,6 @@ window.WK_DATA = {
       11,
       48
     ],
-    "summary": "Οι Bricklayers πήραν την πρόκριση, κυριαρχώντας στα ριμπάουντ και στα σουτ μέσης απόστασης. Για τους Wonder Kids ο Τετράδης Δ. είχε 9 πόντους και 14 ριμπάουντ.",
     "mvp": "Λοΐζος (αντίπαλος)",
     "mvpStats": "14 πόντοι, 10 ριμπάουντ",
     "wonderPlayer": "Τετράδης Δ.",
@@ -798,7 +780,6 @@ window.WK_DATA = {
       19,
       61
     ],
-    "summary": "Οι Legends επικράτησαν σε κλειστό παιχνίδι, περιορίζοντας τους Wonder Kids στους 6 πόντους στην τρίτη περίοδο.",
     "url": "https://atlasbasket.gr/posts/division1_r7_legendsvswonderkids"
   },
   {
@@ -818,7 +799,6 @@ window.WK_DATA = {
       17,
       60
     ],
-    "summary": "Οι Wonder Kids είχαν το προβάδισμα για μεγάλο διάστημα, αλλά οι Mad Bulls έκαναν ανατροπή στο τέλος.",
     "url": "https://atlasbasket.gr/posts/division1_south_r11_wonderkidsvsmadbulls"
   },
   {
@@ -838,7 +818,6 @@ window.WK_DATA = {
       13,
       64
     ],
-    "summary": "Η είσοδος του Συμπάρδη άλλαξε την εικόνα. Οι Wonder Kids ανέβασαν την αμυντική ένταση και έτρεξαν στο ανοιχτό γήπεδο.",
     "mvp": "Τάσος Συμπάρδης",
     "mvpStats": "17 πόντοι, 5 ριμπάουντ, 6 ασίστ, 5 κλεψίματα, 1 κόψιμο",
     "keyPlayer": "Κώστας Γαρδέρης",
@@ -862,7 +841,6 @@ window.WK_DATA = {
       16,
       60
     ],
-    "summary": "Οι Wonder Kids έμειναν κοντά στο σκορ, όμως τα εύστοχα τρίποντα των Κατρακείλα στο δεύτερο ημίχρονο έκριναν το ματς. Ξεχώρισε ο Φεργαδιώτης.",
     "mvp": "Μ. Γιανδήμας (αντίπαλος)",
     "mvpStats": "30 πόντοι, 15 ριμπάουντ, 6 ασίστ, 3 κλεψίματα",
     "wonderPlayer": "Α. Φεργαδιώτης",
@@ -886,7 +864,6 @@ window.WK_DATA = {
       14,
       67
     ],
-    "summary": "Μετά από αμφίρροπο πρώτο μισό, οι Wonder Kids ανέβασαν ρυθμό και πήραν προβάδισμα 13 πόντων στο Game 1 των προημιτελικών.",
     "url": "https://atlasbasket.gr/posts/playoffs_div2_top8_g1_wonderkidsvsmpyraklis"
   },
   {
@@ -906,7 +883,6 @@ window.WK_DATA = {
       14,
       56
     ],
-    "summary": "Οι Bricks κυριάρχησαν στο δεύτερο ημίχρονο και πήραν την πρόκριση στο Final Four.",
     "url": "https://atlasbasket.gr/posts/summerleague_d3_top8_wonderkidsvsthebricks"
   }
 ]
