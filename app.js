@@ -1,5 +1,17 @@
 document.getElementById("year")?.replaceChildren(String(new Date().getFullYear()));
 const data = window.WK_DATA || {players:[],matches:[]};
+const leaders = document.getElementById("leaders-grid");
+if(leaders) {
+  const available = data.players.filter(p=>p.hasStats);
+  const categories = [
+    ["PTS","ΠΟΝΤΟΙ","pts"],["REB","ΡΙΜΠΑΟΥΝΤ","reb"],["AST","ΑΣΙΣΤ","ast"],
+    ["STL","ΚΛΕΨΙΜΑΤΑ","stl"],["EFF","ΑΞΙΟΛΟΓΗΣΗ","eff"]
+  ];
+  leaders.innerHTML = categories.map(([abbr,label,key])=>{
+    const top = [...available].sort((a,b)=>(b[key]||0)-(a[key]||0)).slice(0,3);
+    return `<article class="leader-card"><div class="leader-heading"><span>${abbr}</span><b>${label}</b></div>${top.map((p,i)=>`<div class="leader-row"><span class="leader-rank">0${i+1}</span><span class="leader-name">${esc(p.name)}</span><strong>${p[key]??0}</strong></div>`).join("")}</article>`;
+  }).join("");
+}
 const roster = document.getElementById("roster");
 if(roster) roster.innerHTML = data.players.map(p=>`<article class="player-card"><div class="player-number">${p.number ?? "—"}</div><div class="player-info"><span>WONDER KIDS / PLAYER</span><h3>${esc(p.name)}</h3><small>${p.number ? "#"+p.number : "ΑΡΙΘΜΟΣ ΦΑΝΕΛΑΣ TBA"}</small></div></article>`).join("");
 const stats = document.getElementById("stats-body");
