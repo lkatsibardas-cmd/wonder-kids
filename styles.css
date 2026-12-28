@@ -339,3 +339,85 @@ body{background:#080808;color:#f5f4ef}
 
 /* Hide the admin entry from public navigation; admin page remains owner-only by convention. */
 .site-header .nav a[href="admin.html"]{display:none!important}
+
+
+/* Mobile-first navigation and homepage shortcuts */
+@media(max-width:560px){
+  .site-header{
+    height:auto;
+    min-height:0;
+    padding:10px 12px 12px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:7px;
+  }
+  .site-header .brand{width:100%;justify-content:center}
+  .site-header .brand-logo{width:132px;height:54px}
+  .site-header .menu-toggle{display:none!important}
+  .site-header .nav{
+    display:grid!important;
+    position:static;
+    width:100%;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:7px;
+    padding:0;
+    margin:0;
+    background:transparent;
+    border:0;
+  }
+  .site-header .nav a{
+    min-width:0;
+    min-height:48px;
+    padding:7px 3px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:3px;
+    border:1px solid #3c3321;
+    border-radius:7px;
+    background:linear-gradient(145deg,#191711,#090909);
+    color:#e7e2d5;
+    font-size:17px;
+  }
+  .site-header .nav a span{
+    font-size:8px;
+    line-height:1.15;
+    letter-spacing:.25px;
+    text-align:center;
+  }
+  .site-header .nav a.active{border-color:#d6a52d;color:#f6cb59}
+  .dashboard-home{display:flex;flex-direction:column}
+  .dashboard-hero{display:contents}
+  .dashboard-hero-logo{order:0}
+  .dashboard-shortcuts{
+    order:1;
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px;
+    width:100%;
+    padding:0 12px;
+    margin:0 auto 15px;
+  }
+  .dashboard-shortcuts a{
+    min-height:66px;
+    padding:10px 9px;
+    gap:8px;
+    border-radius:9px;
+  }
+  .dashboard-shortcuts a>b{font-size:23px}
+  .dashboard-shortcuts strong{font-size:16px;line-height:1.1}
+  .dashboard-shortcuts small{font-size:8px}
+  .dashboard-shortcuts a>i{font-size:12px;margin-left:auto}
+  .home-leaders-panel{
+    order:2;
+    width:100%;
+    padding:0 12px 18px;
+  }
+  .home-match-dashboard{order:3;width:100%}
+  .home-instagram-section{order:4}
+}
+@media(min-width:561px){
+  .dashboard-shortcuts{display:none!important}
+}
