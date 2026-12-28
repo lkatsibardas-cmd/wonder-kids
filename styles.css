@@ -318,3 +318,21 @@ body{background:#080808;color:#f5f4ef}
 .program-placeholder h2{font:900 clamp(30px,5vw,52px) 'Barlow Condensed';margin:15px 0 8px}
 .program-placeholder p{max-width:520px;color:#aaa;font-size:12px;line-height:1.8;margin:0}
 @media(max-width:850px){.nav{flex-wrap:wrap;gap:14px}.nav a{font-size:9px}}
+
+/* Instagram feed section */
+.home-instagram-section{margin:34px clamp(18px,3vw,42px) 42px;padding:27px clamp(16px,2.5vw,34px) 30px;border:1px solid rgba(218,178,83,.68);border-radius:10px;background:radial-gradient(ellipse at 50% 0,rgba(111,82,31,.18),transparent 58%),linear-gradient(145deg,#14130f,#080808 70%);box-shadow:0 12px 35px rgba(0,0,0,.28)}
+.instagram-section-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:22px}
+.instagram-section-heading>div>span{font-size:9px;letter-spacing:2.5px;font-weight:900;color:var(--gold)}
+.instagram-section-heading h2{font:900 clamp(24px,3vw,38px)/1.1 'Barlow Condensed',sans-serif;color:#f5f2e9;margin:8px 0}
+.instagram-section-heading h2 em{font-style:normal;color:var(--gold)}
+.instagram-section-heading p{font-size:11px;color:#a8a39a;margin:0}
+.instagram-follow-link{display:inline-flex;align-items:center;gap:9px;white-space:nowrap;padding:12px 17px;border-radius:6px;border:1px solid #d6ad50;background:linear-gradient(135deg,#e7c15d,#b98728);color:#17130a;text-decoration:none;font-size:10px;font-weight:900;letter-spacing:.7px}
+.instagram-follow-link span{font-size:19px;line-height:1}
+.instagram-widget-frame{min-height:190px;border:1px solid rgba(218,178,83,.22);border-radius:8px;background:rgba(255,255,255,.025);overflow:hidden}
+.instagram-widget-placeholder{min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;gap:8px}
+.instagram-mark{font-size:32px;color:var(--gold);line-height:1}
+.instagram-widget-placeholder strong{font:800 16px 'Barlow Condensed',sans-serif;color:#f5f2e9;letter-spacing:1px}
+.instagram-widget-placeholder p{font-size:11px;color:#aaa;margin:0}
+.instagram-widget-placeholder a{font-size:10px;color:var(--gold);font-weight:800;text-decoration:none;margin-top:4px}
+.instagram-widget-placeholder a:hover,.instagram-follow-link:hover{filter:brightness(1.12)}
+@media(max-width:650px){.home-instagram-section{margin:26px 12px 32px;padding:20px 14px}.instagram-section-heading{align-items:flex-start;flex-direction:column}.instagram-follow-link{align-self:flex-start}.instagram-section-heading p{line-height:1.6}}
