@@ -1,5 +1,10 @@
 name: Update Atlas Division 1 South standings
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_standings.py"
+      - ".github/workflows/update-standings.yml"
   workflow_dispatch:
   schedule:
     - cron: "17 6 * * *"
