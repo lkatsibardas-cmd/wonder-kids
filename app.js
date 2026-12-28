@@ -6,7 +6,31 @@ function pct(s){const m=String(s||"").match(/\(([-\d.]+)%\)/);return m?m[1]+"%":
 const leaders=document.getElementById("leaders-grid");
 if(leaders){const available=data.players.filter(p=>p.hasStats);const cats=[["PTS","ΠΟΝΤΟΙ","pts"],["REB","ΡΙΜΠΑΟΥΝΤ","reb"],["AST","ΑΣΙΣΤ","ast"],["STL","ΚΛΕΨΙΜΑΤΑ","stl"],["EFF","ΑΞΙΟΛΟΓΗΣΗ","eff"]];leaders.innerHTML=cats.map(([abbr,label,key])=>{const top=[...available].sort((a,b)=>(b[key]||0)-(a[key]||0)).slice(0,3);return `<article class="leader-card"><div class="leader-heading"><span>${abbr}</span><b>${label}</b></div>${top.map((p,i)=>`<div class="leader-row"><span class="leader-rank">0${i+1}</span><span class="leader-name">${esc(p.name)}</span><strong>${p[key]??0}</strong></div>`).join("")}</article>`;}).join("");}
 const roster=document.getElementById("roster");
-if(roster)roster.innerHTML=data.players.map(p=>`<article class="player-card"><div class="player-number">${p.number??"—"}</div><div class="player-info"><h3>${esc(p.name)}</h3><small>${p.number?"#"+p.number:"ΑΡΙΘΜΟΣ —"}</small></div></article>`).join("");
+function playerAverage(p,key){return p.gp?((Number(p[key])||0)/p.gp).toFixed(1):"—";}
+function playerProfile(p){
+ const stat=(label,value)=>`<div class="profile-stat"><span>${label}</span><b>${value}</b></div>`;
+ const shooting=(label,value)=>`<div class="profile-shooting-row"><span>${label}</span><b>${esc(value||"—")}</b></div>`;
+ const modal=document.createElement("div");
+ modal.className="player-profile-overlay";
+ modal.setAttribute("role","dialog");modal.setAttribute("aria-modal","true");modal.setAttribute("aria-label","Καρτέλα παίκτη "+p.name);
+ modal.innerHTML=`<section class="player-profile-card">
+ <button class="profile-close" type="button" aria-label="Κλείσιμο">×</button>
+ <div class="profile-hero"><div class="profile-jersey">${p.number??"—"}</div><div class="profile-identity"><span>WONDER KIDS · PLAYER PROFILE</span><h2>${esc(p.name)}</h2><small>${p.number?"JERSEY #"+esc(p.number):"BASKETBALL PLAYER"}</small></div></div>
+ <div class="profile-summary-grid">${stat("ΣΥΜΜΕΤΟΧΕΣ",p.gp??0)}${stat("ΛΕΠΤΑ / ΑΓΩΝΑ",playerAverage(p,"min"))}${stat("ΠΟΝΤΟΙ / ΑΓΩΝΑ",playerAverage(p,"pts"))}${stat("ΡΙΜΠΑΟΥΝΤ / ΑΓΩΝΑ",playerAverage(p,"reb"))}${stat("ΑΣΙΣΤ / ΑΓΩΝΑ",playerAverage(p,"ast"))}${stat("EFF / ΑΓΩΝΑ",playerAverage(p,"eff"))}</div>
+ <div class="profile-section-title">ΣΥΝΟΛΙΚΗ ΠΡΟΣΦΟΡΑ</div><div class="profile-stats-grid">${stat("ΠΟΝΤΟΙ",p.pts??0)}${stat("ΡΙΜΠΑΟΥΝΤ",p.reb??0)}${stat("ΑΣΙΣΤ",p.ast??0)}${stat("ΚΛΕΨΙΜΑΤΑ",p.stl??0)}${stat("ΚΟΨΙΜΑΤΑ",p.blk??0)}${stat("EFFICIENCY",p.eff??0)}${stat("ΛΑΘΗ",p.tov??0)}${stat("ΦΑΟΥΛ",p.pf??0)}</div>
+ <div class="profile-section-title">ΠΟΣΟΣΤΑ ΕΥΣΤΟΧΙΑΣ</div><div class="profile-shooting">${shooting("ΕΛΕΥΘΕΡΕΣ ΒΟΛΕΣ",p.ft)}${shooting("ΔΙΠΟΝΤΑ",p.two)}${shooting("ΤΡΙΠΟΝΤΑ",p.three)}</div>
+ <p class="profile-note">Οι μέσοι όροι υπολογίζονται ανά συμμετοχή με βάση τα διαθέσιμα στατιστικά της περιόδου.</p>
+ </section>`;
+ document.body.appendChild(modal);
+ const close=()=>modal.remove();
+ modal.querySelector(".profile-close").addEventListener("click",close);
+ modal.addEventListener("click",e=>{if(e.target===modal)close();});
+ const onKey=e=>{if(e.key==="Escape"){close();document.removeEventListener("keydown",onKey);}};
+ document.addEventListener("keydown",onKey);
+ modal.querySelector(".profile-close").focus();
+}
+if(roster)roster.innerHTML=data.players.map((p,i)=>`<button type="button" class="player-card player-card-button" data-player-index="${i}" aria-label="Άνοιγμα καρτέλας ${esc(p.name)}"><div class="player-number">${p.number??"—"}</div><div class="player-info"><h3>${esc(p.name)}</h3><small>${p.number?"#"+p.number:"ROSTER PLAYER"}</small></div><span class="player-card-open">ΠΡΟΦΙΛ ↗</span></button>`).join("");
+roster?.addEventListener("click",e=>{const card=e.target.closest("[data-player-index]");if(card)playerProfile(data.players[Number(card.dataset.playerIndex)]);});
 const stats=document.getElementById("stats-body");
 if(stats){
  const search=document.getElementById("stats-search"),sort=document.getElementById("stats-sort"),summary=document.getElementById("stats-summary");
