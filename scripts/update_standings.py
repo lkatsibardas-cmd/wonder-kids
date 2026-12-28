@@ -121,25 +121,24 @@ async def main():
         page = await browser.new_page(locale="el-GR")
         await page.goto(EVENTS_URL, wait_until="domcontentloaded", timeout=60000)
         await page.wait_for_timeout(7000)
-        events_html = await page.content()
-        events_soup = BeautifulSoup(events_html, "html.parser")
-        standings_url = find_standings_url(events_soup)
-        print(f"Found Division 1 standings page: {standings_url}")
-        await page.goto(standings_url, wait_until="domcontentloaded", timeout=60000)
-        await page.wait_for_timeout(5000)
+        division1_rankings = page.locator('[id="rankings-Division 1"]')
+        if await division1_rankings.count() == 0:
+            raise RuntimeError("Could not find the Division 1 standings tab on AtlasBasket events page.")
+        await division1_rankings.click(force=True)
+        await page.wait_for_timeout(4000)
         standings_html = await page.content()
-        rows = extract_table(standings_html, standings_url)
+        rows = extract_table(standings_html, EVENTS_URL)
         await browser.close()
     result = {
         "competition": "Division 1 South",
         "source": EVENTS_URL,
-        "standingsUrl": standings_url,
+        "standingsUrl": EVENTS_URL,
         "lastUpdated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "rows": rows,
     }
     with open("data/standings.json", "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
-    print(f"Updated {len(rows)} standings rows from {standings_url}")
+    print(f"Updated {len(rows)} standings rows from AtlasBasket Division 1")
 
 if __name__ == "__main__":
     asyncio.run(main())
