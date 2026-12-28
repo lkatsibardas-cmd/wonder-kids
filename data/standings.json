@@ -1,11 +1,13 @@
 {
   "competition": "Division 1 South",
   "source": "https://atlasbasket.gr/events",
-  "lastUpdated": "2026-12-28",
+  "standingsUrl": "https://atlasbasket.gr/events",
+  "lastUpdated": "2026-12-28T12:06:23+00:00",
   "rows": [
     {
       "position": 1,
-      "team": "LIONS",
+      "team": "1 LIONS",
+      "logo": "https://api.atlasbasket.gr/storage/37423/conversions/logo-thumb.jpg",
       "points": 19,
       "games": 10,
       "wins": 9,
@@ -17,7 +19,8 @@
     },
     {
       "position": 2,
-      "team": "WONDER KIDS",
+      "team": "2 WONDER KIDS",
+      "logo": "https://api.atlasbasket.gr/storage/37377/conversions/logo-thumb.jpg",
       "points": 18,
       "games": 10,
       "wins": 8,
@@ -29,7 +32,8 @@
     },
     {
       "position": 3,
-      "team": "VOTSALAKIA BC",
+      "team": "3 VOTSALAKIA BC",
+      "logo": "https://api.atlasbasket.gr/storage/37769/conversions/logo-thumb.jpg",
       "points": 17,
       "games": 10,
       "wins": 7,
@@ -41,7 +45,8 @@
     },
     {
       "position": 4,
-      "team": "ΕΛΛΑΝΙΟΙ",
+      "team": "4 ΕΛΛΑΝΙΟΙ",
+      "logo": "https://api.atlasbasket.gr/storage/37401/conversions/logo-thumb.jpg",
       "points": 17,
       "games": 10,
       "wins": 7,
@@ -53,7 +58,8 @@
     },
     {
       "position": 5,
-      "team": "STREET FIGHTERS",
+      "team": "5 STREET FIGHTERS",
+      "logo": "https://api.atlasbasket.gr/storage/21234/conversions/logo-thumb.jpg",
       "points": 16,
       "games": 10,
       "wins": 6,
@@ -65,7 +71,8 @@
     },
     {
       "position": 6,
-      "team": "WEST BALLERZ",
+      "team": "6 WEST BALLERZ",
+      "logo": "https://api.atlasbasket.gr/storage/28174/conversions/logo-thumb.jpg",
       "points": 16,
       "games": 10,
       "wins": 6,
@@ -77,7 +84,8 @@
     },
     {
       "position": 7,
-      "team": "SAPIOI",
+      "team": "7 SAPIOI",
+      "logo": "https://api.atlasbasket.gr/storage/35458/conversions/logo-thumb.jpg",
       "points": 13,
       "games": 10,
       "wins": 3,
@@ -89,7 +97,8 @@
     },
     {
       "position": 8,
-      "team": "AEGINA SHAKERS",
+      "team": "8 AEGINA SHAKERS",
+      "logo": "https://api.atlasbasket.gr/storage/37422/conversions/logo-thumb.jpg",
       "points": 13,
       "games": 10,
       "wins": 3,
@@ -101,7 +110,8 @@
     },
     {
       "position": 9,
-      "team": "BEASLEYS",
+      "team": "9 BEASLEYS",
+      "logo": "https://api.atlasbasket.gr/storage/15271/conversions/logo-thumb.jpg",
       "points": 12,
       "games": 10,
       "wins": 2,
@@ -113,7 +123,8 @@
     },
     {
       "position": 10,
-      "team": "ABALEIROS",
+      "team": "10 ABALEIROS",
+      "logo": "https://api.atlasbasket.gr/storage/15482/conversions/logo-thumb.jpg",
       "points": 11,
       "games": 10,
       "wins": 2,
@@ -125,7 +136,8 @@
     },
     {
       "position": 11,
-      "team": "NEAPOLI PISTOLS",
+      "team": "11 NEAPOLI PISTOLS",
+      "logo": "https://api.atlasbasket.gr/storage/37770/conversions/logo-thumb.jpg",
       "points": 11,
       "games": 10,
       "wins": 2,
