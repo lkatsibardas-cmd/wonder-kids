@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Refresh the Division 1 South table from AtlasBasket's public events page."""
-import json, re, sys
+import asyncio, json, re
 from datetime import datetime, timezone
 from urllib.parse import urljoin
-import requests
 from bs4 import BeautifulSoup
+from playwright.async_api import async_playwright
 
 EVENTS_URL = "https://atlasbasket.gr/events"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; WonderKidsStandingsBot/1.0)"}
@@ -106,16 +106,21 @@ def extract_table(page_html, page_url):
             return rows
     raise RuntimeError("Could not parse a Division 1 South standings table from the linked AtlasBasket page.")
 
-def main():
-    session = requests.Session()
-    session.headers.update(HEADERS)
-    events = session.get(EVENTS_URL, timeout=30)
-    events.raise_for_status()
-    events_soup = BeautifulSoup(events.text, "html.parser")
-    standings_url = find_standings_url(events_soup)
-    page = session.get(standings_url, timeout=30)
-    page.raise_for_status()
-    rows = extract_table(page.text, standings_url)
+async def main():
+    async with async_playwright() as p:
+        browser = await p.chromium.launch()
+        page = await browser.new_page(locale="el-GR")
+        await page.goto(EVENTS_URL, wait_until="domcontentloaded", timeout=60000)
+        await page.wait_for_timeout(7000)
+        events_html = await page.content()
+        events_soup = BeautifulSoup(events_html, "html.parser")
+        standings_url = find_standings_url(events_soup)
+        print(f"Found Division 1 standings page: {standings_url}")
+        await page.goto(standings_url, wait_until="domcontentloaded", timeout=60000)
+        await page.wait_for_timeout(5000)
+        standings_html = await page.content()
+        rows = extract_table(standings_html, standings_url)
+        await browser.close()
     result = {
         "competition": "Division 1 South",
         "source": EVENTS_URL,
@@ -125,8 +130,6 @@ def main():
     }
     with open("data/standings.json", "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+        f.write("\\n")
     print(f"Updated {len(rows)} standings rows from {standings_url}")
 
-if __name__ == "__main__":
-    main()
