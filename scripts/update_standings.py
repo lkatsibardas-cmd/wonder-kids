@@ -10,7 +10,7 @@ EVENTS_URL = "https://atlasbasket.gr/events"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; WonderKidsStandingsBot/1.0)"}
 
 def norm(value):
-    return re.sub(r"\\s+", " ", value or "").strip().casefold()
+    return re.sub(r"\s+", " ", value or "").strip().casefold()
 
 def find_standings_url(soup):
     candidates = []
@@ -50,6 +50,8 @@ def number(text):
 def extract_table(page_html, page_url):
     soup = BeautifulSoup(page_html, "html.parser")
     for table in soup.find_all("table"):
+        if "wonder kids" not in norm(table.get_text(" ", strip=True)):
+            continue
         trs = table.find_all("tr")
         if len(trs) < 3:
             continue
@@ -70,10 +72,10 @@ def extract_table(page_html, page_url):
         for cells, texts in parsed:
             if all(c.name == "th" for c in cells):
                 continue
-            team_index = next((i for i, t in enumerate(texts) if t and not re.fullmatch(r"\\d+", t.strip())), None)
+            team_index = next((i for i, t in enumerate(texts) if t and not re.fullmatch(r"\d+", t.strip())), None)
             if team_index is None:
                 continue
-            team = re.sub(r"\\s+", " ", texts[team_index]).strip()
+            team = re.sub(r"\s+", " ", texts[team_index]).strip()
             if not team or any(x in norm(team) for x in ("ομάδα", "team")):
                 continue
             # Locate the eight table statistics from the end of the row, ignoring logo and rank cells.
@@ -123,7 +125,7 @@ def main():
     }
     with open("data/standings.json", "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
-        f.write("\\n")
+        f.write("\n")
     print(f"Updated {len(rows)} standings rows from {standings_url}")
 
 if __name__ == "__main__":
