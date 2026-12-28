@@ -438,3 +438,37 @@ body{background:#080808;color:#f5f4ef}
   .home-instagram-section{order:4!important}
 }
 @media(min-width:561px){.dashboard-shortcuts{display:none!important}}
+
+
+/* Mobile cleanup requested: keep navigation tabs, remove homepage center logo and shortcut tiles. */
+@media(max-width:560px){
+  .dashboard-home .dashboard-hero-logo{display:none!important}
+  .dashboard-home .dashboard-shortcuts{display:none!important}
+  .dashboard-home .home-leaders-panel{padding-top:18px}
+}
+
+/* Match archive mobile alignment: score and stats link get separate rows/space. */
+@media(max-width:560px){
+  .matches-page{padding:34px 12px!important}
+  .matches-intro{margin-bottom:28px}
+  .division-block{margin:26px 0 36px}
+  .division-bar{padding:16px 14px!important;align-items:center}
+  .division-bar h2{font-size:30px!important}
+  .division-games{padding:0 8px 10px!important}
+  .game-table-head,.game-row{
+    grid-template-columns:minmax(0,.72fr) minmax(0,1.45fr) minmax(78px,1fr)!important;
+    column-gap:7px!important;
+  }
+  .game-table-head{padding:13px 4px!important;font-size:8px!important;letter-spacing:.7px!important}
+  .game-row{position:relative!important;min-height:0!important;padding:18px 4px!important;row-gap:9px!important;align-items:center!important}
+  .game-date{font-size:9px!important;line-height:1.35}
+  .game-opponent{font-size:11px!important;line-height:1.3;overflow-wrap:anywhere}
+  .game-score-wrap{grid-column:3!important;grid-row:1!important;display:flex!important;flex-direction:column!important;align-items:flex-end!important;justify-content:center!important;gap:5px!important;min-width:0!important;flex-wrap:nowrap!important}
+  .game-score-wrap .game-score{font-size:22px!important;line-height:1!important;margin:0!important}
+  .game-result{font-size:7px!important;padding:4px 6px!important}
+  .game-link{grid-column:3!important;grid-row:2!important;justify-self:end!important;align-self:start!important;margin:0!important;padding:8px 9px!important;font-size:8px!important;white-space:nowrap}
+  .game-details{grid-column:1/-1!important;width:100%!important;min-width:0!important;margin:8px 0 2px!important;padding:12px 9px!important;box-sizing:border-box!important;overflow:hidden}
+  .quarter-results{grid-template-columns:minmax(0,1.35fr) repeat(5,minmax(0,.72fr))!important;gap:2px!important;font-size:9px!important}
+  .quarter-results>*{padding:4px 1px!important;overflow-wrap:anywhere}
+  .quarter-results strong{font-size:8px!important}
+}
