@@ -130,3 +130,5 @@ async def main():
         json.dump(result, f, ensure_ascii=False, indent=2)
     print(f"Updated {len(rows)} standings rows from {standings_url}")
 
+if __name__ == "__main__":
+    asyncio.run(main())
