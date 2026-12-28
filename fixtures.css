@@ -1,0 +1,35 @@
+/* Wonder Kids — schedule and next game */
+.wk-next{position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:24px;margin:24px clamp(18px,3vw,48px) 0;padding:24px clamp(18px,3vw,36px);border:1px solid #8e713a;border-radius:12px;background:radial-gradient(ellipse at 85% 0,#3a2d15 0,transparent 55%),linear-gradient(120deg,#1d1b16,#0d0d0d 75%);box-shadow:0 12px 35px #0005}
+.wk-next[hidden],.wk-next [hidden]{display:none!important}
+.wk-next-kicker,.wk-fixture-round{font-size:10px;font-weight:900;letter-spacing:1.6px;color:var(--gold,#c8a85b);text-transform:uppercase}
+.wk-next h2{font:900 clamp(32px,4vw,48px)/1.05 'Barlow Condensed',Arial,sans-serif;margin:8px 0 10px;overflow-wrap:anywhere}
+.wk-next h2 em{font-style:normal;color:var(--gold,#c8a85b)}
+.wk-next-meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;color:#e4e1d8;font-size:13px;font-weight:700;line-height:1.5}
+.wk-next-meta span::before{color:var(--gold);margin-right:6px}
+.wk-next-date::before{content:'◷'}
+.wk-next-venue::before{content:'◆'}
+.wk-next-note{margin:13px 0 0;color:#b1aca1;font-size:11px;line-height:1.4}
+.wk-next-right{min-width:0}
+.wk-timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.wk-timer>div{min-width:0;text-align:center;padding:11px 3px;background:#0a0a0a;border:1px solid #59472a;border-radius:7px}
+.wk-timer strong{display:block;color:#f6d582;font:900 clamp(27px,4vw,43px)/1 'Barlow Condensed',Arial,sans-serif;font-variant-numeric:tabular-nums}
+.wk-timer span{display:block;color:#c2b9a5;font-size:9px;font-weight:800;letter-spacing:.4px;margin-top:7px}
+.wk-next-link{display:block;text-align:right;font-size:10px;letter-spacing:.8px;font-weight:900;color:var(--gold);margin-top:12px}
+.wk-next-link:hover{text-decoration:underline}
+.wk-program-sub{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 24px;color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.7px}
+.wk-program-provisional{padding:7px 10px;border:1px solid #745b2c;border-radius:4px;color:#e4ca91;background:#231d11;font-size:10px;letter-spacing:.4px}
+.wk-fixtures{display:grid;gap:12px}
+.wk-fixture{display:grid;grid-template-columns:minmax(140px,.8fr) minmax(220px,2fr) minmax(140px,1fr);gap:20px;align-items:center;padding:19px 24px;background:linear-gradient(120deg,#191814,#101010 70%);border:1px solid #34312a;border-radius:9px;min-width:0}
+.wk-fixture.is-next{border-color:#c8a85b;box-shadow:inset 4px 0 #c8a85b;background:linear-gradient(120deg,#2c2313,#111 65%)}
+.wk-fixture.is-past{opacity:.72}
+.wk-fixture-date,.wk-fixture-match,.wk-fixture-venue{min-width:0;overflow-wrap:anywhere}
+.wk-fixture-date time{display:block;font:800 27px/1.1 'Barlow Condensed',Arial,sans-serif;margin:6px 0;color:#f5f4f0}
+.wk-fixture-date small,.wk-fixture-venue small{display:block;color:#b9b5aa;font-size:11px;line-height:1.5}
+.wk-fixture-venue strong{font-size:14px;line-height:1.5;color:#f5f4f0;display:block;margin-top:4px}
+.wk-fixture-match{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font:800 clamp(22px,2.4vw,30px)/1.15 'Barlow Condensed',Arial,sans-serif}
+.wk-fixture-match strong{color:var(--gold);font-weight:900}
+.wk-fixture-match b{font:800 11px Manrope,Arial,sans-serif;color:#bcb6a7}
+.wk-fixture-status{display:block;color:#f3d37e;font-size:10px;font-weight:900;letter-spacing:.4px;margin-top:8px}
+.wk-fixture.is-past .wk-fixture-status{color:#aaa}
+@media(max-width:850px){.wk-next{grid-template-columns:1fr;gap:16px}.wk-fixture{grid-template-columns:minmax(120px,.8fr) minmax(0,1.5fr) minmax(100px,.8fr);gap:14px;padding:17px}}
+@media(max-width:560px){.wk-next{margin:14px 12px 0;padding:17px 14px;gap:15px}.wk-next h2{font-size:32px}.wk-next-meta{font-size:12px;gap:5px 12px}.wk-timer>div{padding:10px 2px}.wk-timer strong{font-size:30px}.wk-timer span{font-size:8px}.wk-next-link{text-align:center}.program-page{padding:32px 12px!important}.program-page .page-title{font-size:clamp(38px,10vw,58px);overflow-wrap:anywhere}.wk-program-sub{margin:0 0 18px;font-size:11px}.wk-fixture{grid-template-columns:1fr 1fr;gap:13px;padding:14px}.wk-fixture-match{grid-column:1/-1;grid-row:2;font-size:25px;padding-top:12px;border-top:1px solid #3b3426}.wk-fixture-venue{grid-column:2;grid-row:1;align-self:start}.wk-fixture-date time{font-size:24px}.wk-fixture-venue strong{font-size:12px}.wk-fixture-round{font-size:9px;letter-spacing:.7px}}
