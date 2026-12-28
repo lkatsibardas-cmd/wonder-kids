@@ -40,6 +40,9 @@ def find_standings_url(soup):
         print("ATLAS EVENTS TITLE:", soup.title.get_text(" ", strip=True) if soup.title else "no title")
         print("ATLAS EVENTS TEXT:", soup.get_text(" ", strip=True)[:5000])
         print("ATLAS EVENTS LINKS:", [(a.get_text(" ", strip=True), a.get("href")) for a in soup.find_all("a", href=True)][:100])
+        for node in soup.find_all(string=re.compile("βαθμολογ", re.I)):
+            parent = node.parent
+            print("STANDINGS NODE:", parent.name, parent.attrs, str(parent.parent)[:1800])
         raise RuntimeError("Could not locate the Division 1 standings link on AtlasBasket events page.")
     candidates.sort(reverse=True)
     return candidates[0][1]
