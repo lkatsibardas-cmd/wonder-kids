@@ -171,3 +171,44 @@ body{background:#080808;color:#f5f4ef}
 .home-hero .hero-topline{position:relative;z-index:2}
 .home-hero .hero-topline span{font-size:9px;letter-spacing:2px}
 @media(max-width:700px){.hero-main{min-height:330px}.hero-logo-stage{min-height:320px;padding:25px 0}.hero-logo{width:min(90vw,520px);max-height:290px}}
+
+/* Homepage dashboard layout inspired by the approved reference */
+.dashboard-home{background:#080808;overflow:hidden}
+.dashboard-hero{height:320px;position:relative;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 70%,#28251e 0,#171612 28%,#090909 72%)}
+.dashboard-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.1) 45%,#080808 100%),repeating-linear-gradient(0deg,transparent 0 30px,rgba(255,255,255,.025) 31px 32px);opacity:.85}
+.dashboard-hero:after{content:"";position:absolute;left:-5%;right:-5%;bottom:-62%;height:100%;border:2px solid rgba(212,173,85,.22);border-radius:50%;box-shadow:0 0 0 45px rgba(212,173,85,.025),0 0 0 90px rgba(212,173,85,.018)}
+.arena-lights{position:absolute;inset:0;background:radial-gradient(ellipse at 7% 45%,rgba(255,241,199,.32),transparent 16%),radial-gradient(ellipse at 16% 28%,rgba(255,230,167,.18),transparent 13%),radial-gradient(ellipse at 84% 28%,rgba(255,230,167,.19),transparent 13%),radial-gradient(ellipse at 94% 48%,rgba(255,241,199,.32),transparent 16%);filter:blur(8px)}
+.arena-lights:after{content:"";position:absolute;left:0;right:0;bottom:12%;height:24%;background:repeating-linear-gradient(90deg,transparent 0 4%,rgba(255,255,255,.045) 4.1% 4.25%,transparent 4.4% 8%);mask-image:linear-gradient(transparent,#000)}
+.dashboard-hero-logo{position:relative;z-index:2;width:min(48vw,480px);height:260px;display:grid;place-items:center}
+.dashboard-hero-logo img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;filter:drop-shadow(0 10px 24px #000)}
+.dashboard-shortcuts{margin:0 auto;padding:0 clamp(16px,3vw,48px);max-width:1700px}
+.home-match-dashboard{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:18px clamp(16px,2.4vw,38px) 25px;max-width:1700px;margin:auto}
+.home-division-panel{min-width:0;border:1px solid #9b7425;border-top:7px solid #e8b52f;border-radius:14px;overflow:hidden;background:linear-gradient(145deg,#161616,#090909);box-shadow:0 12px 30px #0008}
+.home-division-silver{border-color:#777;border-top-color:#c9c9c9}
+.home-division-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:15px 19px;border-bottom:3px solid #dca927;background:linear-gradient(110deg,#1d1a13,#080808)}
+.home-division-silver .home-division-heading{border-bottom-color:#bcbcbc;background:linear-gradient(110deg,#242424,#080808)}
+.home-division-heading>div{display:flex;align-items:center;gap:12px}
+.home-division-heading h2{font:900 clamp(24px,2.5vw,36px)/1 'Barlow Condensed';margin:0;color:#f5f5f5}
+.division-emblem{display:grid;place-items:center;width:39px;height:39px;border-radius:50%;background:#e8b52f;color:#17130a;font-size:25px;border:2px solid #ffe18a}
+.home-division-silver .division-emblem{background:#d0d0d0;border-color:#eee;color:#222}
+.home-division-heading>a{font-size:10px;font-weight:800;color:#eac052;white-space:nowrap}
+.home-division-silver .home-division-heading>a{color:#ddd}
+.home-match-head,.home-match-row{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(65px,.65fr) minmax(80px,.8fr) 88px;gap:9px;align-items:center}
+.home-match-head{padding:12px 16px;color:#d4b35e;font-size:9px;font-weight:900;letter-spacing:1px;border-bottom:1px solid #39352c}
+.home-match-row{padding:13px 16px;border-bottom:1px solid #2a2a2a;min-height:56px}
+.home-match-row:last-child{border-bottom:0}
+.home-match-row strong{font-size:12px;line-height:1.35}
+.home-match-row b{font:900 21px 'Barlow Condensed';color:#f2c34d;white-space:nowrap}
+.home-match-row small{font-size:9px;color:#aaa}
+.home-match-row a{justify-self:end;padding:8px 10px;background:linear-gradient(135deg,#f1c34f,#bd851d);border-radius:7px;color:#111;font-size:9px;font-weight:900;white-space:nowrap}
+.home-division-silver .home-match-row b{color:#ddd}
+.home-division-silver .home-match-row a{background:linear-gradient(135deg,#eee,#aaa)}
+.home-match-empty{padding:22px 15px;color:#999;font-size:11px}
+.home-stats-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 1.5fr;align-items:center;gap:0;margin:0 clamp(16px,2.4vw,38px) 28px;border-top:2px solid #9c7729;border-bottom:2px solid #9c7729;background:linear-gradient(90deg,#14120d,#070707,#14120d);box-shadow:0 0 20px #000}
+.home-stats-strip>div{min-height:82px;display:flex;flex-direction:column;justify-content:center;align-items:center;border-right:1px solid #80642b}
+.home-stats-strip b{font:900 35px 'Barlow Condensed';color:#f3c24c}
+.home-stats-strip span{font-size:9px;letter-spacing:1.3px;color:#ccc;font-weight:800}
+.home-stats-motto{font:italic 800 clamp(16px,2vw,27px) 'Barlow Condensed';color:#e9bd50;text-align:center;letter-spacing:1px}
+.home-stats-motto em{color:#fff;font-style:normal}
+@media(max-width:900px){.dashboard-hero{height:275px}.dashboard-hero-logo{width:min(60vw,390px);height:230px}.home-match-dashboard{grid-template-columns:1fr}.home-stats-strip{grid-template-columns:repeat(3,1fr)}.home-stats-motto{grid-column:1/-1;border-top:1px solid #80642b;min-height:54px}}
+@media(max-width:560px){.dashboard-hero{height:235px}.dashboard-hero-logo{width:82vw;height:205px}.dashboard-shortcuts{padding:0 12px}.home-match-dashboard{padding:14px 12px 20px;gap:14px}.home-division-heading{padding:12px}.home-division-heading h2{font-size:27px}.home-division-heading>a{font-size:8px}.home-match-head,.home-match-row{grid-template-columns:minmax(0,1.5fr) minmax(52px,.6fr) 68px;gap:5px;padding-left:9px;padding-right:9px}.home-match-head span:nth-child(3),.home-match-row small{display:none}.home-match-row strong{font-size:10px}.home-match-row b{font-size:19px}.home-match-row a{font-size:8px;padding:7px 8px}.home-stats-strip{margin-left:12px;margin-right:12px}.home-stats-strip>div{min-height:70px}.home-stats-strip b{font-size:29px}}
