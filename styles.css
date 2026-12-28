@@ -336,3 +336,6 @@ body{background:#080808;color:#f5f4ef}
 .instagram-widget-placeholder a{font-size:10px;color:var(--gold);font-weight:800;text-decoration:none;margin-top:4px}
 .instagram-widget-placeholder a:hover,.instagram-follow-link:hover{filter:brightness(1.12)}
 @media(max-width:650px){.home-instagram-section{margin:26px 12px 32px;padding:20px 14px}.instagram-section-heading{align-items:flex-start;flex-direction:column}.instagram-follow-link{align-self:flex-start}.instagram-section-heading p{line-height:1.6}}
+
+/* Hide the admin entry from public navigation; admin page remains owner-only by convention. */
+.site-header .nav a[href="admin.html"]{display:none!important}
