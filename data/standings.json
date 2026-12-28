@@ -1,0 +1,139 @@
+{
+  "competition": "Division 1 South",
+  "source": "https://atlasbasket.gr/events",
+  "lastUpdated": "2026-12-28",
+  "rows": [
+    {
+      "position": 1,
+      "team": "LIONS",
+      "points": 19,
+      "games": 10,
+      "wins": 9,
+      "losses": 1,
+      "for": 781,
+      "against": 541,
+      "diff": 240,
+      "forfeits": 0
+    },
+    {
+      "position": 2,
+      "team": "WONDER KIDS",
+      "points": 18,
+      "games": 10,
+      "wins": 8,
+      "losses": 2,
+      "for": 687,
+      "against": 580,
+      "diff": 107,
+      "forfeits": 0
+    },
+    {
+      "position": 3,
+      "team": "VOTSALAKIA BC",
+      "points": 17,
+      "games": 10,
+      "wins": 7,
+      "losses": 3,
+      "for": 651,
+      "against": 604,
+      "diff": 47,
+      "forfeits": 0
+    },
+    {
+      "position": 4,
+      "team": "ΕΛΛΑΝΙΟΙ",
+      "points": 17,
+      "games": 10,
+      "wins": 7,
+      "losses": 3,
+      "for": 597,
+      "against": 600,
+      "diff": -3,
+      "forfeits": 0
+    },
+    {
+      "position": 5,
+      "team": "STREET FIGHTERS",
+      "points": 16,
+      "games": 10,
+      "wins": 6,
+      "losses": 4,
+      "for": 728,
+      "against": 686,
+      "diff": 42,
+      "forfeits": 0
+    },
+    {
+      "position": 6,
+      "team": "WEST BALLERZ",
+      "points": 16,
+      "games": 10,
+      "wins": 6,
+      "losses": 4,
+      "for": 678,
+      "against": 673,
+      "diff": 5,
+      "forfeits": 0
+    },
+    {
+      "position": 7,
+      "team": "SAPIOI",
+      "points": 13,
+      "games": 10,
+      "wins": 3,
+      "losses": 7,
+      "for": 608,
+      "against": 654,
+      "diff": -46,
+      "forfeits": 0
+    },
+    {
+      "position": 8,
+      "team": "AEGINA SHAKERS",
+      "points": 13,
+      "games": 10,
+      "wins": 3,
+      "losses": 7,
+      "for": 620,
+      "against": 647,
+      "diff": -27,
+      "forfeits": 0
+    },
+    {
+      "position": 9,
+      "team": "BEASLEYS",
+      "points": 12,
+      "games": 10,
+      "wins": 2,
+      "losses": 8,
+      "for": 573,
+      "against": 700,
+      "diff": -127,
+      "forfeits": 0
+    },
+    {
+      "position": 10,
+      "team": "ABALEIROS",
+      "points": 11,
+      "games": 10,
+      "wins": 2,
+      "losses": 8,
+      "for": 497,
+      "against": 607,
+      "diff": -110,
+      "forfeits": 1
+    },
+    {
+      "position": 11,
+      "team": "NEAPOLI PISTOLS",
+      "points": 11,
+      "games": 10,
+      "wins": 2,
+      "losses": 8,
+      "for": 559,
+      "against": 687,
+      "diff": -128,
+      "forfeits": 1
+    }
+  ]
+}
