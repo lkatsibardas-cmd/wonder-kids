@@ -118,6 +118,26 @@
     "keyStats": "17 πόντοι, 12 ριμπάουντ, 1 κλέψιμο, 1 κόψιμο"
   }
 ];
+  const awards = {
+  "https://atlasbasket.gr/posts/south_d1_r1_wonderkidsvsabaleiros": {
+    "mvp": "Κώστας Τσέλιος",
+    "mvpStats": "13 πόντοι, 10 ριμπάουντ, 1 κλέψιμο, 3 κοψίματα",
+    "keyPlayer": "Δημήτρης Χατζηαντωνιάδης",
+    "keyStats": "15 πόντοι, 13 ριμπάουντ"
+  },
+  "https://atlasbasket.gr/posts/south_d1_r4_sapioivswonderkids": {
+    "mvp": "Τάσος Συμπάρδης",
+    "mvpStats": "28 πόντοι, 9 ριμπάουντ, 3 ασίστ, 3 κλεψίματα",
+    "keyPlayer": "Κώστας Γαρδέρης",
+    "keyStats": "6 πόντοι, 5 ριμπάουντ, 11 ασίστ, 5 κλεψίματα"
+  }
+};
+  for (const match of matches) {
+    const award = awards[String(match.url || '').toLowerCase()];
+    if (award && Array.isArray(match.quarters) && Number(match.quarters[9]) > Number(match.quarters[4])) {
+      Object.assign(match, award);
+    }
+  }
   const known = new Set(matches.map(m => String(m.url || '').toLowerCase()));
   for (const match of additions) {
     const source = match.url.toLowerCase();
