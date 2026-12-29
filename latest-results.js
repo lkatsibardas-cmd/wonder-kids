@@ -12,8 +12,11 @@
     const teams = match.title.split(/\s+[–—-]\s+/);
     const item = element("article", "wk-latest-card");
     const line = element("div", "wk-latest-match");
-    const team = name => element("span", "wk-latest-team" + (/WONDER\s*KIDS/i.test(name) ? " is-wk" : ""), name);
-    line.append(team(teams[0] || ""),element("strong","wk-latest-score",match.score),team(teams[1] || ""));
+    const scores = String(match.score).match(/^\s*(\d+)\s*[-–—]\s*(\d+)\s*$/);
+    const home = scores ? Number(scores[1]) : NaN;
+    const away = scores ? Number(scores[2]) : NaN;
+    const team = (name, winner) => element("span", "wk-latest-team" + (winner ? " is-winner" : ""), name);
+    line.append(team(teams[0] || "",home > away),element("strong","wk-latest-score",match.score),team(teams[1] || "",away > home));
     const mvp = element("div", "wk-latest-mvp");
     const won = Array.isArray(match.quarters) && Number(match.quarters[9]) > Number(match.quarters[4]);
     mvp.append(element("b","","MVP"),document.createTextNode(won && match.mvp ? match.mvp : "—"));
