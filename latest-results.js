@@ -27,12 +27,4 @@
   }
   track.style.setProperty("--wk-results-duration", Math.max(20,matches.length*7)+"s");
   section.hidden=false;
-  const toggle=section.querySelector(".wk-latest-toggle");
-  toggle.addEventListener("click",() => {
-    const paused=section.classList.toggle("is-paused");
-    toggle.setAttribute("aria-pressed",String(paused));
-    toggle.setAttribute("aria-label",paused?"Συνέχιση κύλισης":"Παύση κύλισης");
-    toggle.title=paused?"Συνέχιση κύλισης":"Παύση κύλισης";
-    toggle.textContent=paused?"▶":"Ⅱ";
-  });
 })();
