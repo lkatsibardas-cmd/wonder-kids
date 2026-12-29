@@ -5,6 +5,7 @@
 <meta name="theme-color" content="#080808"><title>Wonder Kids | Basketball</title>
 <link rel="stylesheet" href="styles.css?v=15">
 <link rel="stylesheet" href="fixtures.css?v=1">
+<link rel="stylesheet" href="latest-results.css?v=1">
 </head>
 <body>
 <header class="site-header">
@@ -20,6 +21,10 @@
 <a href="gallery.html">▧ <span>Gallery</span></a></nav>
 </header>
 <main class="dashboard-home">
+<section class="wk-latest-results" id="wk-latest-results" aria-labelledby="wk-latest-heading" hidden>
+<div class="wk-latest-heading"><h2 id="wk-latest-heading">LATEST <em>RESULTS</em></h2><button class="wk-latest-toggle" type="button" aria-label="Παύση κύλισης" aria-pressed="false" title="Παύση κύλισης">Ⅱ</button></div>
+<div class="wk-latest-window"><div class="wk-latest-track" id="wk-latest-track"></div></div>
+</section>
 <section class="wk-next" id="wk-next" aria-label="Επόμενος αγώνας">
 <div><div class="wk-next-kicker" id="wk-next-round">ΕΠΟΜΕΝΟΣ ΑΓΩΝΑΣ</div><div id="wk-next-details"><h2>WONDER KIDS <em>VS <span id="wk-next-opponent">—</span></em></h2><p class="wk-next-meta"><time class="wk-next-date" id="wk-next-date"></time><span class="wk-next-venue" id="wk-next-venue"></span></p></div><p id="wk-next-empty" hidden>Δεν υπάρχει άλλος προγραμματισμένος αγώνας.</p><p class="wk-next-note">Προσωρινό πρόγραμμα · ενδέχεται να αλλάξει</p></div>
 <div class="wk-next-right"><div id="wk-timer" class="wk-timer" aria-label="Χρόνος μέχρι τον αγώνα"><div><strong id="wk-timer-0">00</strong><span>ΗΜΕΡΕΣ</span></div><div><strong id="wk-timer-1">00</strong><span>ΩΡΕΣ</span></div><div><strong id="wk-timer-2">00</strong><span>ΛΕΠΤΑ</span></div><div><strong id="wk-timer-3">00</strong><span>ΔΕΥΤ.</span></div></div><a class="wk-next-link" href="program.html">ΠΡΟΓΡΑΜΜΑ ΑΓΩΝΩΝ →</a></div>
@@ -49,4 +54,6 @@
 <footer><img class="footer-logo" src="assets/wonder-kids-logo.svg?v=10" alt="Wonder Kids"><span>© <span id="year"></span> WONDER KIDS BASKETBALL CLUB</span></footer>
 <script src="data.js?v=12"></script><script src="app.js?v=11"></script>
 <script src="schedule.js?v=1"></script>
+<script src="season-matches.js?v=1"></script>
+<script src="latest-results.js?v=1"></script>
 </body></html>
