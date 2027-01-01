@@ -1,77 +1,77 @@
 (() => {
   'use strict';
-  // Dates from the provisional Division 1 South second-round schedule.
+  // Dates from the final Division 1 South second-round schedule.
   // ISO timestamps include the Greek UTC offset; update these if the schedule changes.
   const fixtures = [
   {
     "round": 11,
-    "start": "2027-01-17T19:00+02:00",
-    "venue": "Κορυδαλλός / ΔΑΚ",
-    "home": "Wonder Kids",
-    "away": "Abaleiros"
+    "start": "2027-01-17T20:30+02:00",
+    "venue": "ΔΑΚ Κορυδαλλού",
+    "home": "Abaleiros",
+    "away": "Wonder Kids"
   },
   {
     "round": 12,
-    "start": "2027-01-23T20:30+02:00",
-    "venue": "Νίκαια/Πλάτωνας",
-    "home": "Street Fighters",
-    "away": "Wonder Kids"
+    "start": "2027-01-24T22:00+02:00",
+    "venue": "ΔΑΚ Κορυδαλλού",
+    "home": "Wonder Kids",
+    "away": "Street Fighters"
   },
   {
     "round": 13,
-    "start": "2027-01-25T22:30+02:00",
-    "venue": "Κορυδαλλός / ΝΚ",
-    "home": "Wonder Kids",
-    "away": "Ελλάνιοι"
+    "start": "2027-02-01T22:30+02:00",
+    "venue": "Νέο Κλειστό Κορυδαλλού",
+    "home": "Ελλάνιοι",
+    "away": "Wonder Kids"
   },
   {
     "round": 14,
-    "start": "2027-01-30T22:00+02:00",
-    "venue": "Νίκαια/Πλάτωνας",
-    "home": "Sapioi",
-    "away": "Wonder Kids"
+    "start": "2027-02-08T22:30+02:00",
+    "venue": "Νέο Κλειστό Κορυδαλλού",
+    "home": "Wonder Kids",
+    "away": "Sapioi"
   },
   {
     "round": 15,
-    "start": "2027-02-06T20:30+02:00",
-    "venue": "Νίκαια/Πλάτωνας",
-    "home": "Lions",
-    "away": "Wonder Kids"
+    "start": "2027-02-13T20:30+02:00",
+    "venue": "Πλάτων Νίκαιας",
+    "home": "Wonder Kids",
+    "away": "Lions"
   },
   {
     "round": 16,
-    "start": "2027-02-13T20:30+02:00",
-    "venue": "Νίκαια/Πλάτωνας",
-    "home": "Wonder Kids",
-    "away": "West Ballerz"
+    "start": "2027-02-20T22:00+02:00",
+    "venue": "Πλάτων Νίκαιας",
+    "home": "West Ballerz",
+    "away": "Wonder Kids"
   },
   {
     "round": 17,
-    "start": "2027-02-21T22:00+02:00",
-    "venue": "Κορυδαλλός / ΔΑΚ",
-    "home": "Beasley’s",
-    "away": "Wonder Kids"
+    "start": "2027-02-27T22:00+02:00",
+    "venue": "ΔΑΚ Κορυδαλλού",
+    "home": "Wonder Kids",
+    "away": "Beasley’s"
   },
   {
     "round": 18,
-    "start": "2027-02-27T22:00+02:00",
-    "venue": "Κορυδαλλός / ΔΑΚ",
-    "home": "Wonder Kids",
-    "away": "Aegina Shakers"
-  },
-  {
-    "round": 19,
-    "start": "2027-03-06T22:00+02:00",
-    "venue": "Κορυδαλλός / ΔΑΚ",
-    "home": "Βοτσαλάκια BC",
+    "start": "2027-03-08T22:30+02:00",
+    "venue": "Νέο Κλειστό Κορυδαλλού",
+    "home": "Aegina Shakers",
     "away": "Wonder Kids"
   },
   {
-    "round": 20,
-    "start": "2027-03-13T22:00+02:00",
-    "venue": "Νίκαια/Πλάτωνας",
+    "round": 19,
+    "start": "2027-03-20T19:00+02:00",
+    "venue": "ΔΑΚ Κορυδαλλού",
     "home": "Wonder Kids",
-    "away": "Neapoli Pistols"
+    "away": "Βοτσαλάκια BC"
+  },
+  {
+    "round": 20,
+    "start": "2027-03-28T20:30+03:00",
+    "venue": "ΔΑΚ Κορυδαλλού",
+    "home": "Neapoli Pistols",
+    "away": "Wonder Kids"
   }
 ];
   const games = fixtures.map(g => ({...g, timestamp: Date.parse(g.start)})).sort((a,b)=>a.timestamp-b.timestamp);
